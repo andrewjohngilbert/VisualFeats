@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
@@ -10,19 +10,70 @@
     gtag('config', 'G-81D6829LG0');
   </script>
 
-  <!-- Structured data -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition</title>
+  <meta name="description" content="Seeing Just Enough: the contribution of hands, objects and mid- to high-level visual features to egocentric action recognition. Explore our bioRxiv preprint, data and analysis code.">
+  <meta name="keywords" content="egocentric action recognition, minimal video, hierarchical feature extraction, spatiotemporal features, SHAP, feature importance, semantic modelling, Filip Rybansky, Sadegh Rahmaniboldaji, Andrew Gilbert, Frank Guerin, Anya Hurlbert, Quoc Vuong">
+  <meta name="author" content="Filip Rybansky, Sadegh Rahmaniboldaji, Andrew Gilbert, Frank Guerin, Anya C. Hurlbert, Quoc C. Vuong">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/VisualFeats/">
+
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/VisualFeats/">
+  <meta property="og:title" content="Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition">
+  <meta property="og:description" content="We identify which hands, objects and visual features are critical for recognising actions from challenging egocentric videos using minimal video configurations.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/VisualFeats/assets/VisualFeatsTeaserWide.jpg">
+  <meta property="og:image:width" content="729">
+  <meta property="og:image:height" content="438">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition">
+  <meta name="twitter:description" content="We identify which hands, objects and visual features are critical for recognising actions from challenging egocentric videos using minimal video configurations.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/VisualFeats/assets/VisualFeatsTeaserWide.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition">
+  <meta name="citation_author" content="Filip Rybansky">
+  <meta name="citation_author" content="Sadegh Rahmaniboldaji">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="Frank Guerin">
+  <meta name="citation_author" content="Anya C. Hurlbert">
+  <meta name="citation_author" content="Quoc C. Vuong">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_journal_title" content="bioRxiv">
+  <meta name="citation_doi" content="10.64898/2026.02.15.705896">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/VisualFeats/assets/SeeingJustEnoughPaper.pdf">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
     "headline": "Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition",
     "author": [
-      { "@type": "Person", "name": "Filip Rybansky" },
-      { "@type": "Person", "name": "Sadegh Rahmaniboldaji" },
-      { "@type": "Person", "name": "Andrew Gilbert" },
-      { "@type": "Person", "name": "Frank Guerin" },
-      { "@type": "Person", "name": "Anya C. Hurlbert" },
-      { "@type": "Person", "name": "Quoc C. Vuong" }
+      {
+        "@type": "Person",
+        "name": "Filip Rybansky"
+      },
+      {
+        "@type": "Person",
+        "name": "Sadegh Rahmaniboldaji"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Frank Guerin"
+      },
+      {
+        "@type": "Person",
+        "name": "Anya C. Hurlbert"
+      },
+      {
+        "@type": "Person",
+        "name": "Quoc C. Vuong"
+      }
     ],
     "datePublished": "2026-02-17",
     "identifier": {
@@ -35,169 +86,73 @@
       "name": "bioRxiv"
     },
     "url": "https://andrewjohngilbert.github.io/VisualFeats/",
-    "image": "assets/VisualFeatsTeaserWide.jpg",
+    "image": "https://andrewjohngilbert.github.io/VisualFeats/assets/VisualFeatsTeaserWide.jpg",
     "description": "We combine semantic modelling and feature reduction methods to identify the contribution of hands, objects and mid- to high-level visual features to egocentric action recognition in challenging home environments."
   }
   </script>
 
-  <!-- Social share buttons -->
-  <div class="social-share">
-    <p>Share this research:</p>
-    <a href="https://twitter.com/intent/tweet?url=https://andrewjohngilbert.github.io/VisualFeats/&text=Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition" target="_blank" class="button is-small is-info">
-      <i class="fab fa-twitter"></i> Twitter
-    </a>
-    <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://andrewjohngilbert.github.io/VisualFeats/" target="_blank" class="button is-small is-link">
-      <i class="fab fa-linkedin"></i> LinkedIn
-    </a>
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/project.css">
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/project.js"></script>
+</head>
+<body class="project-page">
+
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
   </div>
 
-  <meta charset="utf-8">
-
-  <!-- Meta tags -->
-  <meta name="description" content="Seeing Just Enough: the contribution of hands, objects and mid- to high-level visual features to egocentric action recognition. Explore our bioRxiv preprint, data and analysis code.">
-  <meta property="og:title" content="Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition"/>
-  <meta property="og:description" content="We identify which hands, objects and visual features are critical for recognising actions from challenging egocentric videos using minimal video configurations."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/VisualFeats/"/>
-
-  <meta property="og:image" content="assets/VisualFeatsTeaserWide.jpg" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-  <meta name="twitter:title" content="Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition">
-  <meta name="twitter:description" content="bioRxiv preprint on the contribution of hands, objects and visual features to egocentric action recognition using minimal recognisable configurations.">
-  <meta name="twitter:image" content="assets/VisualFeatsTeaserWide.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <meta name="keywords" content="egocentric action recognition, minimal video, hierarchical feature extraction, spatiotemporal features, SHAP, feature importance, semantic modelling, Filip Rybansky, Sadegh Rahmaniboldaji, Andrew Gilbert, Frank Guerin, Anya Hurlbert, Quoc Vuong">
-  <meta name="author" content="Filip Rybansky, Sadegh Rahmaniboldaji, Andrew Gilbert, Frank Guerin, Anya C. Hurlbert, Quoc C. Vuong">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Seeing Just Enough: Hands, Objects and Visual Features for Egocentric Action Recognition</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
-</head>
-
-<body>
-
-  <!-- Title / authors -->
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">
-              Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition
-            </h1>
-
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">
-                <a href="https://github.com/filip1O" target="_blank">Filip Rybansky*</a><sup>1</sup>,
-              </span>
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/sadegh-rahmani" target="_blank">Sadegh Rahmaniboldaji*</a><sup>2</sup>,
-              </span>
-              <span class="author-block">
-                <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>2</sup>,
-              </span>
-              <span class="author-block">
-                <a href="https://www.surrey.ac.uk/people/frank-guerin" target="_blank">Frank Guerin</a><sup>2</sup>,
-              </span>
-              <span class="author-block">
-                <a href="https://www.ncl.ac.uk/medical-sciences/people/profile/annahurlbert.html" target="_blank">Anya C. Hurlbert</a><sup>1</sup>,
-              </span>
-              <span class="author-block">
-                <a href="https://www.ncl.ac.uk/medical-sciences/people/profile/quocvuong.html" target="_blank">Quoc C. Vuong</a><sup>1</sup>
-              </span>
-            </div>
-
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">
-                * These authors contributed equally<br>
-                <sup>1</sup>Newcastle University   
-                <sup>2</sup>University of Surrey<br>
-                bioRxiv preprint, doi:
-                <a href="https://doi.org/10.64898/2026.02.15.705896" target="_blank">
-                  10.64898/2026.02.15.705896
-                </a> (2026)
-              </span>
-            </div>
-
-            <!-- Links: paper, code, data -->
-            <div class="column has-text-centered">
-              <div class="publication-links">
-
-                <span class="link-block">
-                  <a href="assets/SeeingJustEnoughPaper.pdf" target="_blank"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                    </span>
-                    <span>Paper (bioRxiv)</span>
-                  </a>
-                </span>
-
-
-                <span class="link-block">
-                  <a href="https://github.com/filip1O/Seeing-Just-Enough-The-Contribution-of-Visual-Features-to-Egocentric-Action-Recognition" target="_blank"
-                     class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code & Data</span>
-                  </a>
-                </span>
-
-              </div>
-            </div>
-
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://github.com/filip1O" target="_blank" rel="noopener">Filip Rybansky</a><sup>1*</sup>,</span>
+        <span class="author-block"><a href="https://www.linkedin.com/in/sadegh-rahmani" target="_blank" rel="noopener">Sadegh Rahmaniboldaji</a><sup>2*</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/frank-guerin" target="_blank" rel="noopener">Frank Guerin</a><sup>2</sup>,</span>
+        <span class="author-block"><a href="https://www.ncl.ac.uk/medical-sciences/people/profile/anyahurlbert.html" target="_blank" rel="noopener">Anya C. Hurlbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.ncl.ac.uk/psychology/people/profile/quocvuong.html" target="_blank" rel="noopener">Quoc C. Vuong</a><sup>1</sup></span>
       </div>
+      <div class="affiliations">
+        <span><sup>1</sup> Newcastle University</span>
+        <span><sup>2</sup> University of Surrey</span>
+      </div>
+      <p class="author-note">* These authors contributed equally</p>
+      <p class="venue">bioRxiv preprint, 2026, doi: <a href="https://doi.org/10.64898/2026.02.15.705896" target="_blank" rel="noopener">10.64898/2026.02.15.705896</a></p>
+      <div class="publication-links">
+        <a class="button" href="assets/SeeingJustEnoughPaper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper (bioRxiv)</span></a>
+        <a class="button" href="https://github.com/filip1O/Seeing-Just-Enough-The-Contribution-of-Visual-Features-to-Egocentric-Action-Recognition" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-github" aria-hidden="true"></i></span><span>Code &amp; Data</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section is-tight">
+    <div class="container question-banner">
+      <h2 class="title is-2">What visual information is just enough for humans to recognise everyday actions from egocentric videos?</h2>
     </div>
   </section>
 
-  <!-- Short tagline -->
-  <section class="hero is-light">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h2 class="subtitle is-4">
-              What visual information is just enough for humans to recognise everyday actions from egocentric videos?
-            </h2>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Teaser image -->
-  <section class="hero teaser">
+  <section class="section is-tight">
     <div class="container is-max-desktop">
       <div class="hero-body">
-        <img src="assets/VisualFeatsSystem.jpg" alt="Pipeline for identifying critical hands, objects and visual features for egocentric action recognition">
-        <h2 class="subtitle has-text-centered">
-          We combine a language-model based semantic labelling framework with a recursive video reduction paradigm to identify minimal recognisable configurations (MIRCs) for egocentric actions. From these MIRCs, we quantify the contribution of hands, manipulated objects, scene background and mid-level visual features such as orientation and motion signals to human action recognition.
-        </h2>
+        <img src="assets/VisualFeatsSystem.jpg" alt="Pipeline for identifying critical hands, objects and visual features for egocentric action recognition" width="4000" height="2250" loading="lazy">
+        <p class="figure-caption is-long">We combine a language-model based semantic labelling framework with a recursive video reduction paradigm to identify minimal recognisable configurations (MIRCs) for egocentric actions. From these MIRCs, we quantify the contribution of hands, manipulated objects, scene background and mid-level visual features such as orientation and motion signals to human action recognition.</p>
       </div>
     </div>
   </section>
 
-  <!-- Abstract -->
-  <section class="section hero is-light">
+  <section class="section is-band" id="abstract">
     <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
@@ -215,55 +170,65 @@
     </div>
   </section>
 
-  <!-- Call to action -->
-  <section class="section cta">
-    <div class="container has-text-centered">
-      <h2 class="title is-4">Want to explore the details?</h2>
-      <p>Download the full preprint or browse the analysis code and data used to derive minimal recognisable configurations and feature importance.</p>
-      <a href="assets/SeeingJustEnoughPaper.pdf" class="button is-primary is-rounded">Download Paper</a>
-      <a href="https://github.com/filip1O/Seeing-Just-Enough-The-Contribution-of-Visual-Features-to-Egocentric-Action-Recognition" class="button is-link is-rounded" target="_blank">Code & Data</a>
-    </div>
-  </section>
-
-  <!-- Dataset / stimuli description -->
-  <section class="hero teaser">
+  <section class="section">
     <div class="container is-max-desktop">
       <div class="hero-body">
         <h2 class="title is-3">Egocentric Minimal Video Stimuli</h2>
-        <!-- TODO: replace with appropriate figure(s) -->
-        <img src="assets/VisualFeatsDatasetOverview.jpg" alt="Overview of egocentric action videos and minimal recognisable configurations">
-        <h2 class="subtitle has-text-centered">
-          We start from 237 egocentric kitchen videos from the EPIC-KITCHENS-100 dataset and derive robust human ground truth labels using a semantic similarity framework. From consistently recognised Easy and Hard videos, we recursively crop and temporally scramble the videos to obtain 474 minimal recognisable configurations (MIRCs) and their spatial and spatiotemporal variants. These stimuli allow us to probe which regions and features are indispensable for human action recognition.
-        </h2>
+        <img src="assets/VisualFeatsDatasetOverview.jpg" alt="Overview of egocentric action videos and minimal recognisable configurations" width="3250" height="2250" loading="lazy">
+        <p class="figure-caption is-long">We start from 237 egocentric kitchen videos from the EPIC-KITCHENS-100 dataset and derive robust human ground truth labels using a semantic similarity framework. From consistently recognised Easy and Hard videos, we recursively crop and temporally scramble the videos to obtain 474 minimal recognisable configurations (MIRCs) and their spatial and spatiotemporal variants. These stimuli allow us to probe which regions and features are indispensable for human action recognition.</p>
       </div>
     </div>
   </section>
 
-  <!-- Key findings -->
-  <section class="hero teaser">
+  <section class="section is-band">
     <div class="container is-max-desktop">
       <div class="hero-body">
         <h2 class="title is-3">Key Findings</h2>
-        <img src="assets/VisualFeatsResults.jpg" alt="Summary of recognition decline and recognition gap results">
-        <h2 class="subtitle has-text-centered">
-          The mean reduction rate and distribution of recognition gap for Easy and Hard videos in Experiment 2. A) The mean reduction rate at each reduction level for Easy and Hard videos. Reduction level 7 only involved quadrants with assumed unrecognizability so the reduction rate could not be calculated (see Table 5). Error bars reflect 95% confidence intervals. B) The probability distribution of the reduction rate for Easy and Hard videos. A negative value meant that recognition improved after the quadrant was reduced. C) The probability distribution of the recognition gap for MIRCs and their Spatial subMIRCs. D) The probability distribution of the recognition gap for spatiotemporal MIRCs and their spatiotemporal subMIRC.
-        </h2>
+        <img src="assets/VisualFeatsResults.jpg" alt="Summary of recognition decline and recognition gap results" width="1387" height="1076" loading="lazy">
+        <p class="figure-caption is-long">The mean reduction rate and distribution of recognition gap for Easy and Hard videos in Experiment 2. A) The mean reduction rate at each reduction level for Easy and Hard videos. Reduction level 7 only involved quadrants with assumed unrecognizability so the reduction rate could not be calculated (see Table 5). Error bars reflect 95% confidence intervals. B) The probability distribution of the reduction rate for Easy and Hard videos. A negative value meant that recognition improved after the quadrant was reduced. C) The probability distribution of the recognition gap for MIRCs and their Spatial subMIRCs. D) The probability distribution of the recognition gap for spatiotemporal MIRCs and their spatiotemporal subMIRC.</p>
         <h2 class="title is-3">Importance of Features</h2>
-        <img src="assets/VisualFeatsResultsFeatures.jpg" alt="Summary of feature importance">
-        <h2 class="subtitle has-text-centered">
-          Feature importance for significant binary classifications in Experiment 2. A) Mean feature importance for the classification of MIRC vs unrecognizable quadrants from Easy videos. B) Mean feature importance for the classification of MIRC vs unrecognizable quadrants from Hard videos. C) Mean feature importance for the classification of Easy vs Hard MIRCs. Mean feature importance greater than the Boruta Threshold (purple) were significantly informative for the classifier. Features are ordered by their SHAP summaries in Figure S6.1 of the Supplementary Material. Error bars reflect 95% confidence intervals.
-        </h2>        
+        <img src="assets/VisualFeatsResultsFeatures.jpg" alt="Summary of feature importance" width="1387" height="1256" loading="lazy">
+        <p class="figure-caption is-long">Feature importance for significant binary classifications in Experiment 2. A) Mean feature importance for the classification of MIRC vs unrecognizable quadrants from Easy videos. B) Mean feature importance for the classification of MIRC vs unrecognizable quadrants from Hard videos. C) Mean feature importance for the classification of Easy vs Hard MIRCs. Mean feature importance greater than the Boruta Threshold (purple) were significantly informative for the classifier. Features are ordered by their SHAP summaries in Figure S6.1 of the Supplementary Material. Error bars reflect 95% confidence intervals.</p>
       </div>
     </div>
   </section>
 
+  <section class="section" id="explore">
+    <div class="container has-text-centered">
+      <h2 class="title is-3">Want to explore the details?</h2>
+      <p>Download the full preprint or browse the analysis code and data used to derive minimal recognisable configurations and feature importance.</p>
+      <div class="publication-links">
+        <a class="button" href="assets/SeeingJustEnoughPaper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper (bioRxiv)</span></a>
+        <a class="button" href="https://github.com/filip1O/Seeing-Just-Enough-The-Contribution-of-Visual-Features-to-Egocentric-Action-Recognition" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-github" aria-hidden="true"></i></span><span>Code &amp; Data</span></a>
+      </div>
+    </div>
+  </section>
 
-  <!-- BibTeX -->
+  <section class="section is-band faq" id="faq">
+    <div class="container">
+      <h2 class="title is-3">Frequently Asked Questions</h2>
+      <details open>
+        <summary>What problem does this work address?</summary>
+        <p>We ask which visual features are minimally sufficient for humans to recognise everyday hand–object actions from egocentric videos, and how these features relate to hierarchical theories of visual processing.</p>
+      </details>
+      <details>
+        <summary>How is this different from the Epic ReduAct work?</summary>
+        <p>Epic ReduAct compared human and model performance under spatial reductions. Here we focus solely on human observers and use MIRCs to dissect the contribution of hands, objects, background and mid-level features such as orientation and motion signals.</p>
+      </details>
+      <details>
+        <summary>Where can I find the stimuli and code?</summary>
+        <p>All code and data used to derive MIRCs, compute semantic similarity and run the feature importance analyses are available on our
+          <a href="https://github.com/filip1O/Seeing-Just-Enough-The-Contribution-of-Visual-Features-to-Egocentric-Action-Recognition" target="_blank">GitHub repository</a>.</p>
+      </details>
+    </div>
+  </section>
+
   <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <button class="button is-small is-info" onclick="copyBibtex()">Copy BibTeX</button>
-<pre id="bibtex-entry"><code>@article{Rybansky:SeeingJustEnough:bioRxiv:2026,
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@article{Rybansky:SeeingJustEnough:bioRxiv:2026,
   author  = {Rybansky, Filip and Rahmaniboldaji, Sadegh and Gilbert, Andrew and Guerin, Frank and Hurlbert, Anya C. and Vuong, Quoc C.},
   title   = {Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition},
   journal = {bioRxiv},
@@ -271,74 +236,20 @@
   doi     = {10.64898/2026.02.15.705896},
   url     = {https://doi.org/10.64898/2026.02.15.705896}
 }</code></pre>
-      <script>
-        function copyBibtex() {
-          var bib = document.getElementById('bibtex-entry').innerText;
-          navigator.clipboard.writeText(bib);
-        }
-      </script>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section faq">
-    <div class="container">
-      <h2 class="title is-3">Frequently Asked Questions</h2>
-      <div class="content">
-        <h3>What problem does this work address?</h3>
-        <p>
-          We ask which visual features are minimally sufficient for humans to recognise everyday hand–object actions from egocentric videos, and how these features relate to hierarchical theories of visual processing.
-        </p>
-
-        <h3>How is this different from the Epic ReduAct work?</h3>
-        <p>
-          Epic ReduAct compared human and model performance under spatial reductions. Here we focus solely on human observers and use MIRCs to dissect the contribution of hands, objects, background and mid-level features such as orientation and motion signals.
-        </p>
-
-        <h3>Where can I find the stimuli and code?</h3>
-        <p>
-          All code and data used to derive MIRCs, compute semantic similarity and run the feature importance analyses are available on our
-          <a href="https://github.com/filip1O/Seeing-Just-Enough-The-Contribution-of-Visual-Features-to-Egocentric-Action-Recognition" target="_blank">GitHub repository</a>.
-        </p>
       </div>
     </div>
   </section>
+  </main>
 
-  <!-- Footer -->
   <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <p>
-              <strong>Seeing Just Enough: The Contribution of Hands, Objects and Visual Features to Egocentric Action Recognition</strong>
-              by
-              <a href="https://github.com/filip1O" target="_blank">Filip Rybansky</a>,
-              <a href="#" target="_blank">Sadegh Rahmaniboldaji</a>,
-              <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>,
-              <a href="https://www.surrey.ac.uk/people/frank-guerin" target="_blank">Frank Guerin</a>,
-              <a href="https://www.ncl.ac.uk/medical-sciences/people/profile/annahurlbert.html" target="_blank">Anya C. Hurlbert</a>,
-              and
-              <a href="https://www.ncl.ac.uk/medical-sciences/people/profile/quocvuong.html" target="_blank">Quoc C. Vuong</a>.
-              <br><br>
-              This page was built using the
-              <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
-              which was adopted from the
-              <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-              You are free to borrow the design of this website; we just ask that you link back to this page in the footer.
-              <br>
-              This website is licensed under a
-              <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
-                Creative Commons Attribution-ShareAlike 4.0 International License
-              </a>.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FVisualFeats%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FVisualFeats%2F&amp;text=Seeing%20Just%20Enough%3A%20The%20Contribution%20of%20Hands%2C%20Objects%20and%20Visual%20Features%20to%20Egocentric%20Action%20Recognition" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
   </footer>
-
-  <!-- (Optional) Statcounter or other analytics can go here -->
 
 </body>
 </html>
